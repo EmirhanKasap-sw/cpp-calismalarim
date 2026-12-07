@@ -1,1 +1,1 @@
-Merhaba bu depo benim c++ calısmlarımı iceriyor.
+# Merhaba bu depo benim c++ çalışmalarımı içeriyor.
